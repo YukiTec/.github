@@ -21,7 +21,7 @@
 
 ## 공개 레포
 
-- [dpsnnn-alert](https://github.com/YukiTec/dpsnnn-alert): 방탈출 예약 빈자리를 확인해 텔레그램으로 알리는 봇 (2025)
+- [dpsnnn-alert](https://github.com/YukiTec/dpsnnn-alert): 방탈출 예약 빈자리를 확인해 텔레그램으로 알리는 봇 (2025, 보관)
 - [gamo2-restock-alert](https://github.com/YukiTec/gamo2-restock-alert): 리듬게임 컨트롤러 재입고를 메일로 알리는 봇 (2024)
 
 ## 만든 사람
