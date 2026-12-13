@@ -1,6 +1,6 @@
 <!-- setsuna.kr 웹 레포의 content/*.ts에서 만든 파일입니다. 직접 고치지 말고 web 레포에서 `npm run profile`을 돌리세요. -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/header-dark.png?v=a58696d2"><img src="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/header-light.png?v=4644b9ba" alt="YukiTec. 생각한 서비스를 직접 만들고 운영합니다." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/header-dark.png?v=7d1d256e"><img src="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/header-light.png?v=1df0c92a" alt="YukiTec. 생각한 서비스를 직접 만들고 운영합니다." width="100%"></picture>
 
 [setsuna.kr](https://setsuna.kr) / [제품](https://setsuna.kr/products) / [만든 사람](https://setsuna.kr/about)
 
@@ -12,7 +12,10 @@
 
 ## 제품
 
+<a href="https://setsuna.kr/products/airp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-airp-dark.png?v=ddba0415"><img src="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-airp-light.png?v=5721fe4c" alt="AIRP: AI가 회사에 맞춰 만드는 ERP" width="100%"></picture></a>
+
 <a href="https://setsuna.kr/products/rain"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-rain-dark.png?v=cc2ed7de"><img src="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-rain-light.png?v=5030c007" alt="빗겨가다: 지금 나가면 비 맞을까? 가는 길의 비를 분 단위로" width="100%"></picture></a>
+
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://setsuna.kr/products/updown"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-updown-dark.png?v=c58cc9d9"><img src="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-updown-light.png?v=39dea7d6" alt="업다운: 5분마다 열리는 시장을 자동으로 거래하는 Rust 엔진" width="100%"></picture></a></td><td width="50%" valign="top"><a href="https://setsuna.kr/products/bami"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-bami-dark.png?v=8a4832ed"><img src="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-bami-light.png?v=d455a19a" alt="바미: 내 하루를 기억하는 개인 AI 에이전트" width="100%"></picture></a></td></tr>
