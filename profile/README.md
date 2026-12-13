@@ -12,7 +12,7 @@
 
 ## 제품
 
-<a href="https://setsuna.kr/products/airp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-airp-dark.png?v=ddba0415"><img src="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-airp-light.png?v=5721fe4c" alt="AIRP: AI가 회사에 맞춰 만드는 ERP" width="100%"></picture></a>
+<a href="https://setsuna.kr/products/airp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-airp-dark.png?v=97a09ede"><img src="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-airp-light.png?v=3ada76a2" alt="AIRP: AI가 회사에 맞춰 만드는 ERP" width="100%"></picture></a>
 
 <a href="https://setsuna.kr/products/rain"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-rain-dark.png?v=cc2ed7de"><img src="https://raw.githubusercontent.com/YukiTec/.github/main/profile/assets/card-rain-light.png?v=5030c007" alt="빗겨가다: 지금 나가면 비 맞을까? 가는 길의 비를 분 단위로" width="100%"></picture></a>
 
